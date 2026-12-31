@@ -1,0 +1,35 @@
+strategies:
+  trend_following:
+    enabled: true
+    version: "1.0.0"
+    ema_fast: 9
+    ema_slow: 21
+    rsi_min_bullish: 52.0
+    rsi_max_bullish: 78.0
+    rsi_max_bearish: 48.0
+    rsi_min_bearish: 22.0
+    atr_stop_multiplier: 1.5
+    atr_target_multiplier: 2.5
+    require_vwap_alignment: true
+    min_adx_like_slope: 0.0002
+    cooldown_candles: 3
+
+  breakout:
+    enabled: true
+    version: "1.0.0"
+    lookback_candles: 12
+    volume_multiplier: 1.3
+    atr_stop_multiplier: 1.2
+    atr_target_multiplier: 2.4
+    min_range_atr_ratio: 0.8
+    cooldown_candles: 4
+
+  mean_reversion:
+    enabled: true
+    version: "1.0.0"
+    rsi_oversold: 30.0
+    rsi_overbought: 70.0
+    vwap_zscore_entry: 1.8
+    atr_stop_multiplier: 1.2
+    atr_target_multiplier: 1.8
+    cooldown_candles: 4

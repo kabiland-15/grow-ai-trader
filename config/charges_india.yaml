@@ -1,0 +1,10 @@
+# Indian NSE F&O Options Estimated Transaction Cost Schedule (Groww Retail)
+# NOTE: Verify against latest SEBI/NSE/Groww circulars before live trading.
+options:
+  brokerage_per_order_inr: 20.0
+  stt_sell_pct: 0.10               # STT on option sell turnover (premium)
+  exchange_txn_pct: 0.03503        # NSE F&O options transaction charge
+  sebi_turnover_pct: 0.0001        # Rs 10 per crore
+  stamp_duty_buy_pct: 0.003        # Stamp duty on buy turnover
+  gst_pct: 18.0                    # GST on brokerage + exchange txn + SEBI fee
+  ipft_pct: 0.0005                 # Investor protection fund trust fee
