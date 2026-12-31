@@ -1,0 +1,43 @@
+app:
+  name: grow-ai-trader
+  default_mode: HISTORICAL_REPLAY
+  underlying: NIFTY
+  exchange: NSE
+  timezone: Asia/Kolkata
+  market_open: "09:15"
+  market_close: "15:30"
+  square_off_time: "15:20"
+  candle_interval: 5minute
+
+research:
+  enabled: true
+  schedule_interval_minutes: 15
+  min_regime_change_cooldown_minutes: 10
+  max_debate_rounds: 2
+  use_tauric_live_graph: false
+  stale_after_minutes: 30
+
+replay:
+  default_speed: 10
+  allowed_speeds: [1, 5, 10, 20, 50, 100]
+  ambiguous_intrabar_policy: STOP_LOSS_FIRST
+  default_slippage_bps: 5.0
+  default_spread_bps: 10.0
+  order_latency_ms: 250
+  partial_fill_probability: 0.0
+  initial_capital: 200000.0
+
+options:
+  moneyness_rule: ATM
+  allowed_moneyness: [ATM, ITM_1, OTM_1, OTM_2]
+  min_volume: 100
+  min_open_interest: 1000
+  max_bid_ask_spread_pct: 2.0
+  max_premium: 500.0
+  min_premium: 10.0
+  min_abs_delta: 0.25
+  max_abs_delta: 0.75
+  require_greeks_in_live: true
+  allow_estimated_greeks_in_replay: true
+  prefer_nearest_expiry: true
+  avoid_expiry_day_after: "14:00"
